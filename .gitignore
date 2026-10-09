@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite databases and logs
+*.db
+*.sqlite
+data/
+logs/
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+.coverage
